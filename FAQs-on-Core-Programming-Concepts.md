@@ -9,6 +9,8 @@ Shared resource is called a `critical section` of code. It is a data object whic
 > No concurrent read and write operations are permitted where one thread is writing and another is reading.
 * What is liveness failure?
 > When two threads are waiting on each other and the program fails to make progress.
+* Examples of liveness failure?
+> Deadlock, starvation, livelock.
 * When can you use volatile keyword?
 > Volatile can be used as an alternative to synchronization when mutual exclusion is not needed, only inter thread communication is required.
 * What guarantees does volatile provide?
