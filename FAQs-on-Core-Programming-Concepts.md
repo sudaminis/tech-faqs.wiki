@@ -7,3 +7,12 @@ Shared resource is called a `critical section` of code. It is a data object whic
 * Which concurrent operations are prevented under the concept of mutual exclusion?
 > No two concurrent writes are permitted.
 > No concurrent read and write operations are permitted where one thread is writing and another is reading.
+* What is liveness failure?
+> When two threads are waiting on each other and the program fails to make progress.
+* When can you use volatile keyword?
+> Volatile can be used as an alternative to synchronization when mutual exclusion is not needed, only inter thread communication is required.
+* What guarantees does volatile provide?
+> It guarantees that any read of a volatile variable will always see the most recently written value. A write happens before a read.
+* What is atomic variable?
+> java.util.concurrent.atomic package provides lock-free, thread-safe read/write of single variables. This can be used without synchronization and without declaring the field as volatile.
+
